@@ -22,8 +22,10 @@ If time allows, additional blocks will be implemented for the email editor or st
 
 
 ## Outcome
+milestone 
+https://github.com/premail-co/editor/milestone/1
 
-36% of issues closed .
+36% of issues closed at time of closing the milestone.
 
 ![image](https://user-images.githubusercontent.com/14811752/178188471-2e6a3a7b-c2a8-4fbd-ac4f-cc739d287a8a.png)
 
